@@ -1,0 +1,423 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Open Sans", sans-serif;
+  line-height: 1.6;
+  color: #333;
+  background: #f8f9fa;
+}
+
+.site-container {
+  min-height: 100vh;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+/* ШАПКА */
+.header {
+  background: linear-gradient(135deg, #1a2980, #26d0ce);
+  color: white;
+  padding: 25px;
+  border-radius: 0 0 15px 15px;
+  margin-bottom: 30px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo i {
+  font-size: 2.8rem;
+}
+
+.logo h1 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 700;
+  font-size: 2rem;
+  margin-bottom: 5px;
+}
+
+.logo span {
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+/* ОСНОВНОЕ СОДЕРЖИМОЕ */
+.main-content {
+  margin-bottom: 40px;
+}
+
+/* ОБЩИЕ СТИЛИ ДЛЯ БЛОКОВ */
+.block {
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.08);
+  border: 1px solid #eaeaea;
+  margin-bottom: 30px;
+}
+
+.block-header {
+  background: linear-gradient(135deg, #4a90e2, #3a7bc8);
+  color: white;
+  padding: 20px 30px;
+}
+
+.block-header h2 {
+  font-family: "Montserrat", sans-serif;
+  font-weight: 600;
+  font-size: 1.8rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+}
+
+.block-content {
+  padding: 30px;
+}
+
+/* КАРУСЕЛЬ BOOTSTRAP */
+.carousel-container {
+  margin: 0 auto 40px;
+}
+
+.carousel-slide-content {
+  background: #f8f9fa;
+  min-height: 400px;
+}
+
+.slide-text {
+  flex: 1;
+}
+
+.slide-image {
+  flex: 0 0 40%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 400px;
+}
+
+.slide-image i {
+  font-size: 8rem;
+  color: white;
+  opacity: 0.8;
+}
+
+.carousel-indicators button {
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  margin: 0 5px;
+}
+
+/* ТОВАРЫ */
+.products-grid h3 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.8rem;
+  color: #333;
+}
+
+.product-card {
+  background: #f8f9fa;
+  border-radius: 10px;
+  padding: 20px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 1px solid #eaeaea;
+  height: 100%;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.product-img {
+  width: 100%;
+  height: 180px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.product-img i {
+  font-size: 4rem;
+  color: white;
+}
+
+.product-card h4 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.product-card .price {
+  color: #e24a4a;
+  font-weight: 600;
+  font-size: 1.2rem;
+  margin-bottom: 10px;
+}
+
+.product-card .badge {
+  font-size: 0.8rem;
+  padding: 5px 10px;
+}
+
+/* КОНТАКТЫ */
+.contact-info {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.contact-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 20px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  border-left: 4px solid #4a90e2;
+}
+
+.contact-item i {
+  font-size: 1.5rem;
+  color: #4a90e2;
+  margin-top: 5px;
+}
+
+.contact-item h4 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.2rem;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+.contact-item p {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  margin-bottom: 5px;
+}
+
+.map {
+  background: #f1f5f9;
+  border-radius: 10px;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 30px;
+}
+
+.map-placeholder {
+  text-align: center;
+  color: #666;
+}
+
+.map-placeholder i {
+  font-size: 4rem;
+  color: #4a90e2;
+  margin-bottom: 20px;
+}
+
+.map-placeholder h4 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.5rem;
+  margin-bottom: 10px;
+}
+
+/* ТАБЛИЦЫ */
+.tables-section h3 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.8rem;
+  color: #333;
+}
+
+.table th {
+  font-weight: 600;
+}
+
+.materials-table thead {
+  background: linear-gradient(135deg, #4a90e2, #3a7bc8) !important;
+  color: white;
+}
+
+.sizes-table thead {
+  background: linear-gradient(135deg, #4ae2a3, #3ac8a0) !important;
+  color: white;
+}
+
+.rating {
+  display: flex;
+  justify-content: center;
+  gap: 5px;
+}
+
+.rating i {
+  color: #ddd;
+}
+
+.rating .bi-star-fill {
+  color: #ffc107;
+}
+
+/* ДОПОЛНИТЕЛЬНАЯ ИНФОРМАЦИЯ */
+.info-card {
+  background: #f8f9fa;
+  padding: 25px;
+  border-radius: 10px;
+  text-align: center;
+  border-top: 4px solid #4a90e2;
+  transition: all 0.3s ease;
+  height: 100%;
+}
+
+.info-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+.info-card i {
+  font-size: 2.5rem;
+  color: #4a90e2;
+  margin-bottom: 15px;
+}
+
+.info-card h4 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.3rem;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.info-card p {
+  color: #666;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+/* ПОДВАЛ */
+.footer {
+  background: #333;
+  color: white;
+  padding: 30px 0;
+  border-radius: 15px 15px 0 0;
+  margin-top: 40px;
+}
+
+.footer-info h3 {
+  font-family: "Montserrat", sans-serif;
+  font-size: 1.8rem;
+  margin-bottom: 10px;
+}
+
+.footer-info p {
+  color: #aaa;
+  font-size: 0.95rem;
+  margin-bottom: 5px;
+}
+
+.footer-nav {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* АДАПТИВНОСТЬ */
+@media (max-width: 992px) {
+  .slide-image {
+    display: none;
+  }
+
+  .slide-text {
+    text-align: center;
+  }
+
+  .footer-nav {
+    justify-content: center;
+    margin-top: 20px;
+  }
+}
+
+@media (max-width: 768px) {
+  .header {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px 15px;
+  }
+
+  .logo {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .logo i {
+    font-size: 2.2rem;
+  }
+
+  .logo h1 {
+    font-size: 1.6rem;
+  }
+
+  .block-header h2 {
+    font-size: 1.5rem;
+  }
+
+  .contact-item {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+
+  .product-card {
+    margin-bottom: 20px;
+  }
+}
+
+@media (max-width: 576px) {
+  .site-container {
+    padding: 0 10px;
+  }
+
+  .block-content {
+    padding: 20px;
+  }
+
+  .slide-text h3 {
+    font-size: 1.5rem;
+  }
+
+  .slide-text p {
+    font-size: 1rem;
+  }
+
+  .footer {
+    text-align: center;
+  }
+
+  .footer-nav {
+    justify-content: center;
+  }
+
+  .footer-nav .btn {
+    margin-bottom: 10px;
+  }
+}

@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SportStyle - магазин спортивной одежды</title>
+    <!-- Bootstrap CSS -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Bootstrap Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css"
+    />
+    <!-- Наши стили -->
+    <link rel="stylesheet" href="styles/style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Open+Sans:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <div class="site-container">
+      <!-- Шапка сайта -->
+      <header class="header">
+        <div class="logo">
+          <i class="bi bi-lightning-charge-fill"></i>
+          <h1>SportStyle</h1>
+          <span>Магазин спортивной одежды</span>
+        </div>
+      </header>
+
+      <!-- Три основных блока сайта -->
+      <main class="main-content">
+        <!-- Блок 1: Главная -->
+        <section class="block block-main" id="main">
+          <div class="block-header">
+            <h2><i class="bi bi-house-door"></i> Главная</h2>
+          </div>
+
+          <div class="block-content">
+            <!-- Карусель Bootstrap -->
+            <div class="carousel-container mb-5">
+              <div
+                id="productCarousel"
+                class="carousel slide"
+                data-bs-ride="carousel"
+              >
+                <!-- Индикаторы -->
+                <div class="carousel-indicators">
+                  <button
+                    type="button"
+                    data-bs-target="#productCarousel"
+                    data-bs-slide-to="0"
+                    class="active"
+                  ></button>
+                  <button
+                    type="button"
+                    data-bs-target="#productCarousel"
+                    data-bs-slide-to="1"
+                  ></button>
+                  <button
+                    type="button"
+                    data-bs-target="#productCarousel"
+                    data-bs-slide-to="2"
+                  ></button>
+                </div>
+
+                <!-- Слайды -->
+                <div class="carousel-inner rounded-3 overflow-hidden">
+                  <div class="carousel-item active">
+                    <div
+                      class="carousel-slide-content d-flex align-items-center"
+                    >
+                      <div class="slide-text p-5">
+                        <h3 class="display-5 fw-bold">Беговая коллекция</h3>
+                        <p class="lead">
+                          Легкая и дышащая одежда для марафонцев и любителей
+                          бега
+                        </p>
+                        <a href="#" class="btn btn-primary btn-lg mt-3"
+                          >Смотреть коллекцию</a
+                        >
+                      </div>
+                      <div
+                        class="slide-image"
+                        style="
+                          background: linear-gradient(135deg, #4a90e2, #63b8ff);
+                        "
+                      >
+                        <i class="bi bi-person-running"></i>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <div
+                      class="carousel-slide-content d-flex align-items-center"
+                    >
+                      <div class="slide-text p-5">
+                        <h3 class="display-5 fw-bold">Фитнес-линия</h3>
+                        <p class="lead">
+                          Эластичная одежда для эффективных тренировок в зале
+                        </p>
+                        <a href="#" class="btn btn-danger btn-lg mt-3"
+                          >Смотреть коллекцию</a
+                        >
+                      </div>
+                      <div
+                        class="slide-image"
+                        style="
+                          background: linear-gradient(135deg, #e24a4a, #ff6b6b);
+                        "
+                      >
+                        <i class="bi bi-activity"></i>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="carousel-item">
+                    <div
+                      class="carousel-slide-content d-flex align-items-center"
+                    >
+                      <div class="slide-text p-5">
+                        <h3 class="display-5 fw-bold">Туристическая серия</h3>
+                        <p class="lead">
+                          Прочная экипировка для походов и активного отдыха
+                        </p>
+                        <a href="#" class="btn btn-success btn-lg mt-3"
+                          >Смотреть коллекцию</a
+                        >
+                      </div>
+                      <div
+                        class="slide-image"
+                        style="
+                          background: linear-gradient(135deg, #4ae2a3, #6bffb8);
+                        "
+                      >
+                        <i class="bi bi-signpost-split"></i>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Кнопки навигации -->
+                <button
+                  class="carousel-control-prev"
+                  type="button"
+                  data-bs-target="#productCarousel"
+                  data-bs-slide="prev"
+                >
+                  <span class="carousel-control-prev-icon"></span>
+                </button>
+                <button
+                  class="carousel-control-next"
+                  type="button"
+                  data-bs-target="#productCarousel"
+                  data-bs-slide="next"
+                >
+                  <span class="carousel-control-next-icon"></span>
+                </button>
+              </div>
+            </div>
+
+            <!-- Товары через Grid -->
+            <div class="products-grid">
+              <h3 class="text-center mb-4">Популярные товары</h3>
+              <div class="row g-4">
+                <div class="col-md-3 col-sm-6">
+                  <div class="product-card">
+                    <div class="product-img" style="background-color: #4a90e2">
+                      <i class="bi bi-tshirt"></i>
+                    </div>
+                    <h4>Спортивные футболки</h4>
+                    <p class="price">От 1 499 ₽</p>
+                    <span class="badge bg-primary">Хит продаж</span>
+                  </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                  <div class="product-card">
+                    <div class="product-img" style="background-color: #e24a4a">
+                      <i class="bi bi-shoe-prints"></i>
+                    </div>
+                    <h4>Кроссовки для бега</h4>
+                    <p class="price">От 5 999 ₽</p>
+                    <span class="badge bg-danger">Новинка</span>
+                  </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                  <div class="product-card">
+                    <div class="product-img" style="background-color: #4ae2a3">
+                      <i class="bi bi-wind"></i>
+                    </div>
+                    <h4>Ветровки</h4>
+                    <p class="price">От 3 499 ₽</p>
+                  </div>
+                </div>
+                <div class="col-md-3 col-sm-6">
+                  <div class="product-card">
+                    <div class="product-img" style="background-color: #e2b84a">
+                      <i class="bi bi-capsule"></i>
+                    </div>
+                    <h4>Спортивные шапки</h4>
+                    <p class="price">От 899 ₽</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Блок 2: Контакты -->
+        <section class="block block-contacts" id="contacts">
+          <div class="block-header">
+            <h2><i class="bi bi-telephone"></i> Контакты</h2>
+          </div>
+
+          <div class="block-content">
+            <div class="row">
+              <div class="col-lg-6">
+                <div class="contact-info">
+                  <div class="contact-item">
+                    <i class="bi bi-geo-alt"></i>
+                    <div>
+                      <h4>Адрес магазина</h4>
+                      <p>г. Москва, ул. Спортивная, д. 15</p>
+                      <p>ТЦ "Олимп", 3 этаж</p>
+                    </div>
+                  </div>
+                  <div class="contact-item">
+                    <i class="bi bi-telephone-outbound"></i>
+                    <div>
+                      <h4>Телефоны</h4>
+                      <p>+7 (495) 123-45-67</p>
+                      <p>+7 (800) 100-20-30</p>
+                    </div>
+                  </div>
+                  <div class="contact-item">
+                    <i class="bi bi-clock"></i>
+                    <div>
+                      <h4>Режим работы</h4>
+                      <p>Пн-Пт: 10:00 - 21:00</p>
+                      <p>Сб-Вс: 10:00 - 20:00</p>
+                    </div>
+                  </div>
+                  <div class="contact-item">
+                    <i class="bi bi-envelope"></i>
+                    <div>
+                      <h4>Email</h4>
+                      <p>info@sportstyle.ru</p>
+                      <p>sales@sportstyle.ru</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="col-lg-6">
+                <div class="map">
+                  <div class="map-placeholder">
+                    <i class="bi bi-geo-alt-fill"></i>
+                    <h4>Мы находимся здесь</h4>
+                    <p>Москва, ул. Спортивная, 15</p>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Блок 3: Дополнительная информация -->
+        <section class="block block-info" id="info">
+          <div class="block-header">
+            <h2><i class="bi bi-info-circle"></i> Дополнительная информация</h2>
+          </div>
+
+          <div class="block-content">
+            <!-- Вложенные таблицы через CSS -->
+            <div class="tables-section">
+              <h3 class="text-center mb-4">Сравнение материалов</h3>
+
+              <div class="table-responsive mb-5">
+                <table class="table table-striped table-hover materials-table">
+                  <thead class="table-primary">
+                    <tr>
+                      <th>Материал</th>
+                      <th colspan="3">Характеристики</th>
+                      <th>Использование</th>
+                    </tr>
+                    <tr>
+                      <th></th>
+                      <th>Проветриваемость</th>
+                      <th>Водостойкость</th>
+                      <th>Эластичность</th>
+                      <th></th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>Полиэстер</td>
+                      <td>
+                        <div class="rating">
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star"></i>
+                          <i class="bi bi-star"></i>
+                        </div>
+                      </td>
+                      <td>
+                        <div class="rating">
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star"></i>
+                          <i class="bi bi-star"></i>
+                          <i class="bi bi-star"></i>
+                        </div>
+                      </td>
+                      <td>
+                        <div class="rating">
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star"></i>
+                          <i class="bi bi-star"></i>
+                          <i class="bi bi-star"></i>
+                          <i class="bi bi-star"></i>
+                        </div>
+                      </td>
+                      <td>Футболки, толстовки</td>
+                    </tr>
+                    <tr>
+                      <td>Мембранная ткань</td>
+                      <td>
+                        <div class="rating">
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star"></i>
+                        </div>
+                      </td>
+                      <td>
+                        <div class="rating">
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                        </div>
+                      </td>
+                      <td>
+                        <div class="rating">
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star"></i>
+                          <i class="bi bi-star"></i>
+                          <i class="bi bi-star"></i>
+                        </div>
+                      </td>
+                      <td>Куртки, ветровки</td>
+                    </tr>
+                    <tr>
+                      <td>Эластан</td>
+                      <td>
+                        <div class="rating">
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star"></i>
+                          <i class="bi bi-star"></i>
+                        </div>
+                      </td>
+                      <td>
+                        <div class="rating">
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star"></i>
+                          <i class="bi bi-star"></i>
+                          <i class="bi bi-star"></i>
+                          <i class="bi bi-star"></i>
+                        </div>
+                      </td>
+                      <td>
+                        <div class="rating">
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                          <i class="bi bi-star-fill"></i>
+                        </div>
+                      </td>
+                      <td>Леггинсы, спортивные костюмы</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+
+              <h3 class="text-center mb-4">Таблица размеров</h3>
+
+              <div class="table-responsive">
+                <table class="table table-striped table-hover sizes-table">
+                  <thead class="table-success">
+                    <tr>
+                      <th rowspan="2">Размер</th>
+                      <th colspan="3">Обхват (см)</th>
+                      <th rowspan="2">Рост</th>
+                    </tr>
+                    <tr>
+                      <th>Грудь</th>
+                      <th>Талия</th>
+                      <th>Бедра</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    <tr>
+                      <td>XS</td>
+                      <td>82-86</td>
+                      <td>66-70</td>
+                      <td>90-94</td>
+                      <td>160-165</td>
+                    </tr>
+                    <tr>
+                      <td>S</td>
+                      <td>86-90</td>
+                      <td>70-74</td>
+                      <td>94-98</td>
+                      <td>165-170</td>
+                    </tr>
+                    <tr>
+                      <td>M</td>
+                      <td>90-94</td>
+                      <td>74-78</td>
+                      <td>98-102</td>
+                      <td>170-175</td>
+                    </tr>
+                    <tr>
+                      <td>L</td>
+                      <td>94-98</td>
+                      <td>78-82</td>
+                      <td>102-106</td>
+                      <td>175-180</td>
+                    </tr>
+                    <tr>
+                      <td>XL</td>
+                      <td>98-102</td>
+                      <td>82-86</td>
+                      <td>106-110</td>
+                      <td>180-185</td>
+                    </tr>
+                  </tbody>
+                </table>
+              </div>
+            </div>
+
+            <!-- Дополнительная информация -->
+            <div class="row mt-5">
+              <div class="col-md-3 col-sm-6">
+                <div class="info-card">
+                  <i class="bi bi-truck"></i>
+                  <h4>Доставка</h4>
+                  <p>
+                    Бесплатная доставка при заказе от 5000 ₽. По Москве - 1-2
+                    дня, по России - 3-7 дней.
+                  </p>
+                </div>
+              </div>
+              <div class="col-md-3 col-sm-6">
+                <div class="info-card">
+                  <i class="bi bi-arrow-left-right"></i>
+                  <h4>Возврат</h4>
+                  <p>
+                    Возврат товара в течение 14 дней при сохранении товарного
+                    вида и бирок.
+                  </p>
+                </div>
+              </div>
+              <div class="col-md-3 col-sm-6">
+                <div class="info-card">
+                  <i class="bi bi-shield-check"></i>
+                  <h4>Гарантия</h4>
+                  <p>
+                    Гарантия на все товары 1 год. Официальная гарантия от
+                    производителей.
+                  </p>
+                </div>
+              </div>
+              <div class="col-md-3 col-sm-6">
+                <div class="info-card">
+                  <i class="bi bi-credit-card"></i>
+                  <h4>Оплата</h4>
+                  <p>
+                    Наличными, картой, онлайн-оплата. Рассрочка 0% на 6 месяцев.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <!-- Подвал -->
+      <footer class="footer">
+        <div class="container">
+          <div class="row align-items-center">
+            <div class="col-md-6">
+              <div class="footer-info">
+                <h3>SportStyle</h3>
+                <p>Магазин качественной спортивной одежды и экипировки</p>
+                <p class="mb-0">© 2023 Все права защищены</p>
+              </div>
+            </div>
+            <div class="col-md-6">
+              <div class="footer-nav">
+                <a href="#main" class="btn btn-outline-light me-2">Главная</a>
+                <a href="#contacts" class="btn btn-outline-light me-2"
+                  >Контакты</a
+                >
+                <a href="#info" class="btn btn-outline-light"
+                  >Дополнительная информация</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
